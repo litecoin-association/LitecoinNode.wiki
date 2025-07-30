@@ -1,0 +1,1 @@
+https://github.com/litecoin-association/LitecoinNode.wiki.git
